@@ -1,0 +1,5 @@
+@include('docs/'.$version.'/metric_partner')
+@include('docs/'.$version.'/metric_patient')
+@include('docs/'.$version.'/metric_product')
+@include('docs/'.$version.'/metric_transfer')
+@include('docs/'.$version.'/metric_transfer_closed')

@@ -1,0 +1,7 @@
+@include('docs/originals/01users')
+@include('docs/originals/limbo')
+@include('docs/originals/tenants')
+@include('docs/originals/tenant_shipping')
+@include('docs/originals/drug_v2')
+@include('docs/originals/product_v2')
+@include('docs/originals/operator')

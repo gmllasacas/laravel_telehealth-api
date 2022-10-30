@@ -1,0 +1,37 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+class UserSiteUrl extends Migration
+{
+    /**
+     * Run the migrations.
+     *
+     * @return void
+     */
+    public function up()
+    {
+        if (!Schema::hasColumn('users', 'site_url')) {
+            Schema::table('users', function (Blueprint $table) {
+                $table->string('site_url')->nullable()
+                    ->after('demo');
+            });
+        }
+    }
+
+    /**
+     * Reverse the migrations.
+     *
+     * @return void
+     */
+    public function down()
+    {
+        if (Schema::hasColumn('users', 'site_url')) {
+            Schema::table('users', function($table) {
+                $table->dropColumn('site_url');
+            });
+        }
+    }
+}
